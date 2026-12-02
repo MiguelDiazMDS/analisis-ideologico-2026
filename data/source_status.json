@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-22T12:53:30Z",
+  "checked_at": "2026-12-02T01:58:20Z",
   "sources": [
     {
       "id": "owid_democracy_eiu",
@@ -21,7 +21,7 @@
       "check": {
         "ok": true,
         "status": 200,
-        "last_modified": "Sun, 22 Nov 2026 12:53:28 GMT",
+        "last_modified": "Wed, 02 Dec 2026 01:58:18 GMT",
         "etag": null
       }
     },
@@ -56,7 +56,7 @@
       "check": {
         "ok": true,
         "status": 200,
-        "last_modified": "Sun, 22 Nov 2026 12:53:28 GMT",
+        "last_modified": "Wed, 02 Dec 2026 01:58:18 GMT",
         "etag": "0000b50600968095:dtagent10349261020121938r0uh"
       }
     },
@@ -82,7 +82,7 @@
       "check": {
         "ok": true,
         "status": 200,
-        "last_modified": "Wed, 18 Nov 2026 07:28:19 GMT",
+        "last_modified": "Tue, 01 Dec 2026 14:28:55 GMT",
         "etag": null
       }
     }
